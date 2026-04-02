@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nunu Food Portal 💕</title>
+
+<style>
+    body {
+        font-family: "Comic Sans MS", cursive;
+        background: linear-gradient(to bottom right, #ffeef5, #fff5f9);
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    h1 {
+        color: #ff6fa5;
+        font-size: 28px;
+    }
+
+    p {
+        color: #d63384;
+        font-size: 18px;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 25px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        display: inline-block;
+        margin-top: 30px;
+    }
+
+    button {
+        background: #ffb6c1;
+        border: none;
+        padding: 15px 25px;
+        margin-top: 20px;
+        font-size: 16px;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: #ff8fab;
+    }
+
+    .small {
+        font-size: 14px;
+        color: #999;
+        margin-top: 15px;
+    }
+
+    #afterClick {
+        margin-top: 20px;
+        color: #ff4d88;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🍓 hi nunu what do you want to eat?</h1>
+<p>u have budget of about $6–7 (hehe) 💸</p>
+
+<div class="card">
+    <p>press the button below and tell me what you want 😌</p>
+
+    <a href="https://forms.gle/B727grJfxBNit69g6" target="_blank">
+        <button onclick="showMessage()">💌 tell me now</button>
+    </a>
+
+    <div id="afterClick"></div>
+
+    <div class="small">
+        (choose wisely... i'm paying 💅)
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("afterClick").innerHTML =
+        "order received princess 🍜💖 go submit it!!";
+}
+</script>
+
+</body>
+</html>
